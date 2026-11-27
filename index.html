@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>LifeHub — a connected, patient-centred health ecosystem</title>
+<meta name="description" content="LifeHub is a patient- and family-centred health ecosystem, an advanced MVP in development in the UAE.">
+<style>
+:root{--navy:#0F2742;--ink:#16263A;--soft:#4A5A6E;--paper:#F5F8FB;--blue:#1D63C9;--pale:#E6EEF8;--line:#D3DEEA}
+*{box-sizing:border-box}
+body{margin:0;font-family:Inter,"Segoe UI",Arial,sans-serif;color:var(--ink);background:var(--paper);line-height:1.55}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+header{background:var(--navy);color:#F2F6FA;padding:64px 0 56px}
+.eyebrow{font-size:13px;letter-spacing:.1em;text-transform:uppercase;font-weight:600;color:#8DB6EC;margin:0 0 12px}
+h1{font-size:clamp(32px,6vw,54px);margin:0 0 16px;line-height:1.08}
+h2{font-size:clamp(24px,4vw,30px);margin:0 0 12px;color:var(--navy)}
+h3{font-size:18px;margin:0 0 6px;color:var(--navy)}
+header p.lead{font-size:clamp(17px,2.4vw,20px);max-width:760px;color:#D9E4F0;margin:0 0 20px}
+.note{display:inline-block;background:#17365A;border:1px solid #2B4E78;border-radius:10px;padding:10px 14px;font-size:14px;color:#D9E4F0}
+section{padding:52px 0;border-bottom:1px solid var(--line)}
+.sub{color:var(--soft);margin:0 0 18px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
+.card{background:#fff;border:1px solid var(--line);border-radius:14px;padding:20px}
+.card p{margin:0;color:var(--soft);font-size:15px}
+.tag{display:inline-block;font-size:12px;font-weight:600;border-radius:999px;padding:3px 10px;white-space:nowrap}
+.obs{background:var(--blue);color:#fff}.dev{background:var(--pale);color:var(--blue);border:1px solid var(--blue)}.vis{background:#EEF1F4;color:#4A5A6E;border:1px dashed #8A99AA}
+.eco{background:#fff;border:1px solid var(--line);border-radius:16px;padding:12px}
+.eco svg{display:block;width:100%;height:auto}
+ol.steps{padding-left:22px;color:var(--soft);margin:0}
+ol.steps li{margin-bottom:8px}
+.shots{display:grid;grid-template-columns:1fr 1fr;gap:20px;align-items:start}
+.phone{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+figure{margin:0}
+figure a{display:block}
+figure img{display:block;width:100%;height:auto;border-radius:12px;border:1px solid var(--line);background:#0B1A33}
+figcaption{font-size:14px;color:var(--soft);margin-top:6px}
+.zoom{font-size:13px;color:var(--blue)}
+@media(max-width:720px){.shots{grid-template-columns:1fr}}
+.tbl{overflow-x:auto}
+table{width:100%;border-collapse:collapse;background:#fff;border:1px solid var(--line)}
+td,th{text-align:left;padding:10px 14px;border-bottom:1px solid var(--line);font-size:15px;vertical-align:top}
+th{background:var(--pale);color:var(--navy)}
+footer{background:var(--navy);color:#D9E4F0;padding:40px 0}
+footer a{color:#9CC3F5}
+@media(max-width:600px){.phone{grid-template-columns:1fr}
+.tbl table,.tbl tr,.tbl td{display:block;width:100%}.tbl tr:first-child{display:none}.tbl td{border-bottom:none;padding:8px 14px}.tbl tr{border-bottom:1px solid var(--line);padding:6px 0}
+.eco svg{display:none}.eco-m{display:block!important}}
+.eco-m{display:none;text-align:center}
+.eco-m .core{display:inline-block;background:var(--navy);color:#F2F6FA;font-weight:700;border-radius:999px;padding:14px 26px;font-size:18px;margin:6px 0 10px}
+.eco-m ul{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.eco-m li{border:2px solid var(--blue);border-radius:12px;padding:10px 6px;font-weight:600;color:var(--navy);font-size:15px;background:#fff}
+.eco-m p{font-size:14px;color:var(--blue);font-weight:600;margin:12px 0 4px}
+.eco-m .link{font-size:13px;color:var(--soft);margin:0 0 8px}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+<p class="eyebrow">LifeHub · UAE</p>
+<h1>The patient and the family at the centre of a connected health ecosystem</h1>
+<p class="lead">LifeHub aims to connect patients and families, doctors and specialists, imaging centres and radiologists, laboratories, clinics and multicentre groups around better coordinated care journeys.</p>
+<span class="note">Advanced MVP in development in the UAE · all screens use demonstration data · not used in a real care setting · no pilot to date</span>
+</div></header>
+
+<section><div class="wrap">
+<h2>One ecosystem around the patient</h2>
+<p class="sub">How the actors are meant to work together. This shows the vision, not connections already in operation.</p>
+<div class="eco">
+<svg viewBox="0 0 900 560" role="img" aria-labelledby="ecoTitle ecoDesc">
+<title id="ecoTitle">LifeHub ecosystem</title>
+<desc id="ecoDesc">The patient and family sit at the centre, linked to doctors and specialists, imaging centres and radiologists, laboratories, clinics, and multicentre groups. Check My Health, Ask Zaineb and RADEX support these links. Images and reports stay in medical systems such as RIS and PACS.</desc>
+<g stroke="#9DB6D6" stroke-width="2.5" fill="none">
+<line x1="450" y1="280" x2="450" y2="92"/><line x1="450" y1="280" x2="742" y2="178"/><line x1="450" y1="280" x2="742" y2="390"/>
+<line x1="450" y1="280" x2="450" y2="470"/><line x1="450" y1="280" x2="158" y2="390"/><line x1="450" y1="280" x2="158" y2="178"/>
+</g>
+<g stroke="#C9D6E6" stroke-width="2" stroke-dasharray="6 6" fill="none">
+<path d="M158 178 L450 92 L742 178"/><path d="M742 390 L450 470 L158 390"/><path d="M742 178 L742 390"/><path d="M158 178 L158 390"/>
+</g>
+<g font-family="Inter, Segoe UI, Arial, sans-serif" text-anchor="middle">
+<circle cx="450" cy="280" r="92" fill="#0F2742"/>
+<text x="450" y="272" fill="#F2F6FA" font-size="22" font-weight="700">Patient</text>
+<text x="450" y="300" fill="#F2F6FA" font-size="22" font-weight="700">and family</text>
+<g font-size="17" font-weight="600" fill="#0F2742">
+<rect x="345" y="52" width="210" height="80" rx="16" fill="#fff" stroke="#1D63C9" stroke-width="2"/><text x="450" y="86">Doctors and</text><text x="450" y="108">specialists</text>
+<rect x="637" y="138" width="210" height="80" rx="16" fill="#fff" stroke="#1D63C9" stroke-width="2"/><text x="742" y="172">Imaging centres</text><text x="742" y="194">and radiologists</text>
+<rect x="637" y="350" width="210" height="80" rx="16" fill="#fff" stroke="#1D63C9" stroke-width="2"/><text x="742" y="396">Laboratories</text>
+<rect x="345" y="430" width="210" height="80" rx="16" fill="#fff" stroke="#1D63C9" stroke-width="2"/><text x="450" y="476">Clinics</text>
+<rect x="53" y="350" width="210" height="80" rx="16" fill="#fff" stroke="#1D63C9" stroke-width="2"/><text x="158" y="384">Multicentre</text><text x="158" y="406">groups</text>
+<rect x="53" y="138" width="210" height="80" rx="16" fill="#fff" stroke="#1D63C9" stroke-width="2"/><text x="158" y="172">Prevention</text><text x="158" y="194">(Check My Health)</text>
+</g>
+<g font-size="15" fill="#1D63C9" font-weight="600">
+<text x="450" y="545">Ask Zaineb helps express a need · RADEX coordinates imaging · images stay in RIS/PACS</text>
+</g>
+</g>
+</svg>
+<div class="eco-m">
+<div class="core">Patient and family</div>
+<p class="link">intended to connect, with consent, with</p>
+<ul><li>Doctors and specialists</li><li>Imaging centres and radiologists</li><li>Laboratories</li><li>Clinics</li><li>Multicentre groups</li><li>Prevention (Check My Health)</li></ul>
+<p>Ask Zaineb helps express a need · RADEX coordinates imaging · images stay in RIS/PACS</p>
+</div>
+
+</div>
+</div></section>
+
+<section><div class="wrap">
+<h2>The ecosystem</h2>
+<div class="grid">
+<div class="card"><h3>Patients and families</h3><p>Requests, documents and results in one place; Care Passport and Dental Care; family access governed by consent.</p></div>
+<div class="card"><h3>Doctors and specialists</h3><p>Doctor search and the doctor’s schedule already run in development. Making expertise and sub-specialties visible, and supporting orientation and referral across practice locations, is the direction being built.</p></div>
+<div class="card"><h3>Centres and groups</h3><p>Centre workspaces for requests, rooms, machines and teams, and a group view, run in development. Coordinating a full journey across centres, with each centre keeping its autonomy, is still being built and validated.</p></div>
+<div class="card"><h3>Check My Health</h3><p>Prevention, awareness and screening journeys linked to professionals and centres.</p></div>
+<div class="card"><h3>Ask Zaineb</h3><p>An assistant in development to help patients express a need and find the right path. Clinical decisions stay with professionals.</p></div>
+<div class="card"><h3>RADEX</h3><p>Imaging coordination between needs, centre capabilities and radiologist expertise, in development. Images and reports stay in RIS/PACS.</p></div>
+</div>
+</div></section>
+
+<section><div class="wrap">
+<h2>An illustrative journey (vision)</h2>
+<p class="sub">Drawn from radiology practice to explain how coordination is intended to work. This journey has not been validated end to end; some steps are in development or envisaged.</p>
+<ol class="steps">
+<li>A patient consults a doctor and an exam is needed.</li>
+<li>LifeHub aims to help patient and doctor find a centre with the right machine and expertise.</li>
+<li>The centre would organise rooms, team and preparation, including MRI safety questions when they apply.</li>
+<li>The radiologist reads within the appropriate medical systems; LifeHub does not store images.</li>
+<li>Documents and steps are intended to reach those concerned, according to their rights and the patient’s consent.</li>
+<li>If needed, a laboratory or another specialist could join the same journey.</li>
+</ol>
+</div></section>
+
+<section><div class="wrap">
+<h2>What exists today</h2>
+<p class="sub">All screens come from development environments and use demonstration data. Names and addresses are masked. Tap or click a screen to open it full size.</p>
+<div class="shots">
+<div class="phone">
+<figure><a href="images/patient-home.png" target="_blank" rel="noopener"><img src="images/patient-home.png" width="432" height="366" alt="Patient home screen with imaging, laboratory, doctors, dental, aesthetic, Check My Health and RADEX entries"></a><figcaption>Patient home</figcaption></figure>
+<figure><a href="images/patient-results.png" target="_blank" rel="noopener"><img src="images/patient-results.png" width="432" height="445" alt="Patient results list with a radiology report linked to its request; centre name masked"></a><figcaption>Results linked to the request</figcaption></figure>
+</div>
+<figure><a href="images/group-overview.png" target="_blank" rel="noopener"><picture><source media="(max-width:720px)" srcset="images/group-centres-focus.png"><img src="images/group-overview.png" width="1440" height="693" alt="Multicentre group overview with six demonstration centres of different types; names and addresses masked"></picture></a><figcaption>Multicentre group: each centre keeps its own space <span class="zoom">· open full size</span></figcaption></figure>
+<figure><a href="images/centre-rooms.png" target="_blank" rel="noopener"><picture><source media="(max-width:720px)" srcset="images/centre-rooms-focus.png"><img src="images/centre-rooms.png" width="994" height="460" alt="Centre rooms with modality, opening hours, main machine and current state"></picture></a><figcaption>Rooms: modality, hours, main machine, current state. Demonstration configuration: rooms and equipment do not represent a real or partner centre. <span class="zoom">· open full size</span></figcaption></figure>
+<figure><a href="images/centre-machines.png" target="_blank" rel="noopener"><picture><source media="(max-width:720px)" srcset="images/centre-machines-focus.png"><img src="images/centre-machines.png" width="994" height="368" alt="Machines with vendor, model, room and status; technical values marked to confirm or unknown"></picture></a><figcaption>Machines: declared values stay “to confirm” until verified. Demonstration configuration: machines and their characteristics do not represent a real or partner centre. <span class="zoom">· open full size</span></figcaption></figure>
+<figure><a href="images/centre-staff.png" target="_blank" rel="noopener"><picture><source media="(max-width:720px)" srcset="images/centre-staff-focus.png"><img src="images/centre-staff.png" width="994" height="400" alt="Staff planned by room for CT, MRI and radiography; names masked"></picture></a><figcaption>Staff planned by room <span class="zoom">· open full size</span></figcaption></figure>
+</div>
+
+<h3 style="margin-top:32px">Maturity</h3>
+<p class="sub" style="font-size:15px">Observed in development = seen working in development environments on demonstration data. In development = started, not validated end to end. Envisaged = future direction. Based on the review behind this page, not a full audit of the project.</p>
+<div class="tbl"><table>
+<tr><th>Part</th><th>Status</th></tr>
+<tr><td>Patient app, Care Passport, dental record</td><td><span class="tag obs">Observed in development</span></td></tr>
+<tr><td>Doctor search and schedule; centre, laboratory, dental and group workspaces; rooms, machines and staff planning</td><td><span class="tag obs">Observed in development</span></td></tr>
+<tr><td>Check My Health, Ask Zaineb, RADEX coordination, insurance and e-claims</td><td><span class="tag dev">In development</span></td></tr>
+<tr><td>Integrations with UAE systems such as Malaffi, NABIDH, UAE PASS and RIS/PACS</td><td><span class="tag vis">Not demonstrated in this review</span></td></tr>
+<tr><td>Home services, pharmacies</td><td><span class="tag vis">Envisaged</span></td></tr>
+</table></div>
+</div></section>
+
+<section><div class="wrap">
+<h2>Stage</h2>
+<p class="sub">LifeHub is an advanced MVP in development in the UAE, built by its founder. It is not used in a real care setting and no pilot is running. Next steps: end-to-end validation of key journeys, the applicable regulatory pathway, and a first supervised pilot.</p>
+</div></section>
+
+<footer><div class="wrap">
+<p style="margin:0 0 6px;font-weight:600;color:#F2F6FA">Dr Haythem Rezgui · Founder, LifeHub · Radiologist, based in Dubai</p>
+<p style="margin:0">Contact: <a href="mailto:heithemrezgui@gmail.com">heithemrezgui@gmail.com</a></p>
+<p style="margin:12px 0 0;font-size:13px;color:#8FA3B8">LifeHub does not provide medical advice. All screens shown use demonstration data.</p>
+</div></footer>
+</body>
+</html>
